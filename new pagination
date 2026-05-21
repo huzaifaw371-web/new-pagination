@@ -1,0 +1,31 @@
+<!--
+1) start the HTML document with ' <!DOCTYPE html> ' and set language as English using  '<html lang="en"> .
+
+2)inside the '<head>' section:
+    a)set the page title using '<title> pagination </title>'.
+    b)Add '<meta charset="utf-8">' to support special characters.
+    c)Add '<meta name="ewport" content="width=device-width, initial-scale=1">'
+    to make the page responsive.
+    d)Link bootstrap 4.5.2 CSS using the CDN link.
+    (this provides pagination styling.)
+    e)Link bootstrap 4.5.2 Javascript using the CDN script tag.(pagination styling works with CSS; JS is not required pagination.)
+    3)inside the '<body>' section:
+
+        4)Create a Bootstrap container using '<div class = "container">':
+        a)Adds responsive padding and fixed-width layout.
+
+        5)Add a heading '<h2>': "pagination".
+
+    6)Add a paragraph  '<p>': "fall in love with coding".
+
+    7)create a pagination components using '<ul class="pagination">':
+    a) The 'pagination' class applies Bootstrap pagination styling to the list.
+    8)add pagination item using '<li class"page-item">':
+
+        a)Each page item contain a link <a class="page-link" href="#">...</a>'.
+        b)"previous" link is placed first.
+        c)page number 1, 2, and 3 are placed in the middle.
+        d)"next" link is placed last.
+
+        9) close the '<ul>' , container '<div>', '<body>' , and '<html>' tags to finish the page.
+        -->
